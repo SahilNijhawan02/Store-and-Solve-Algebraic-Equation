@@ -1,0 +1,28 @@
+-------------------------------------------------------------------------------
+Test set: com.algebraic.controller.EquationControllerTest
+-------------------------------------------------------------------------------
+Tests run: 13, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 39.56 s <<< FAILURE! -- in com.algebraic.controller.EquationControllerTest
+com.algebraic.controller.EquationControllerTest.shouldReturnInternalServerErrorForUnexpectedException -- Time elapsed: 0.059 s <<< FAILURE!
+java.lang.AssertionError: No value at JSON path "$.equationId"
+	at org.springframework.test.util.JsonPathExpectationsHelper.evaluateJsonPath(JsonPathExpectationsHelper.java:302)
+	at org.springframework.test.util.JsonPathExpectationsHelper.assertValueIsEmpty(JsonPathExpectationsHelper.java:226)
+	at org.springframework.test.web.servlet.result.JsonPathResultMatchers.lambda$isEmpty$5(JsonPathResultMatchers.java:148)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at com.algebraic.controller.EquationControllerTest.shouldReturnInternalServerErrorForUnexpectedException(EquationControllerTest.java:98)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: com.jayway.jsonpath.PathNotFoundException: No results for path: $['equationId']
+
+com.algebraic.controller.EquationControllerTest.shouldReturnBadRequestForInvalidEquation -- Time elapsed: 0.038 s <<< FAILURE!
+java.lang.AssertionError: No value at JSON path "$.equationId"
+	at org.springframework.test.util.JsonPathExpectationsHelper.evaluateJsonPath(JsonPathExpectationsHelper.java:302)
+	at org.springframework.test.util.JsonPathExpectationsHelper.assertValueIsEmpty(JsonPathExpectationsHelper.java:226)
+	at org.springframework.test.web.servlet.result.JsonPathResultMatchers.lambda$isEmpty$5(JsonPathResultMatchers.java:148)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at com.algebraic.controller.EquationControllerTest.shouldReturnBadRequestForInvalidEquation(EquationControllerTest.java:80)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: com.jayway.jsonpath.PathNotFoundException: No results for path: $['equationId']
+

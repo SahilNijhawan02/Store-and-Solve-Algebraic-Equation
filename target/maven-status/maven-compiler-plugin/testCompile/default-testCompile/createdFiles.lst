@@ -1,0 +1,4 @@
+com\algebraic\service\PostfixTreeServiceTest.class
+com\algebraic\controller\EquationControllerTest.class
+com\algebraic\integration\EquationIntegrationTest.class
+com\algebraic\service\EquationServiceTest.class

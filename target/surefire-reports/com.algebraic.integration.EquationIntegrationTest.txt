@@ -1,0 +1,67 @@
+-------------------------------------------------------------------------------
+Test set: com.algebraic.integration.EquationIntegrationTest
+-------------------------------------------------------------------------------
+Tests run: 8, Failures: 0, Errors: 7, Skipped: 0, Time elapsed: 6.786 s <<< FAILURE! -- in com.algebraic.integration.EquationIntegrationTest
+com.algebraic.integration.EquationIntegrationTest.shouldHandleMixedVariablesAndConstants -- Time elapsed: 0.017 s <<< ERROR!
+java.lang.IllegalArgumentException: Invalid postfix expression: insufficient operands for operator +
+	at com.algebraic.service.PostfixTreeService.buildPostfixTree(PostfixTreeService.java:82)
+	at com.algebraic.service.EquationService.storeEquation(EquationService.java:35)
+	at com.algebraic.integration.EquationIntegrationTest.shouldHandleMixedVariablesAndConstants(EquationIntegrationTest.java:133)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+com.algebraic.integration.EquationIntegrationTest.shouldHandleDivisionAndExponentiation -- Time elapsed: 0.013 s <<< ERROR!
+java.lang.IllegalArgumentException: Invalid postfix expression: insufficient operands for operator ^
+	at com.algebraic.service.PostfixTreeService.buildPostfixTree(PostfixTreeService.java:82)
+	at com.algebraic.service.EquationService.storeEquation(EquationService.java:35)
+	at com.algebraic.integration.EquationIntegrationTest.shouldHandleDivisionAndExponentiation(EquationIntegrationTest.java:149)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+com.algebraic.integration.EquationIntegrationTest.shouldHandleMultipleEquations -- Time elapsed: 0.010 s <<< ERROR!
+java.lang.IllegalArgumentException: Invalid postfix expression: insufficient operands for operator +
+	at com.algebraic.service.PostfixTreeService.buildPostfixTree(PostfixTreeService.java:82)
+	at com.algebraic.service.EquationService.storeEquation(EquationService.java:35)
+	at com.algebraic.integration.EquationIntegrationTest.shouldHandleMultipleEquations(EquationIntegrationTest.java:90)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+com.algebraic.integration.EquationIntegrationTest.shouldCompleteFullWorkflow -- Time elapsed: 0.009 s <<< ERROR!
+java.lang.IllegalArgumentException: Invalid postfix expression: insufficient operands for operator +
+	at com.algebraic.service.PostfixTreeService.buildPostfixTree(PostfixTreeService.java:82)
+	at com.algebraic.service.EquationService.storeEquation(EquationService.java:35)
+	at com.algebraic.integration.EquationIntegrationTest.shouldCompleteFullWorkflow(EquationIntegrationTest.java:41)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+com.algebraic.integration.EquationIntegrationTest.shouldHandleWhitespaceVariations -- Time elapsed: 0.007 s <<< ERROR!
+java.lang.IllegalArgumentException: Invalid postfix expression: insufficient operands for operator +
+	at com.algebraic.service.PostfixTreeService.buildPostfixTree(PostfixTreeService.java:82)
+	at com.algebraic.service.EquationService.storeEquation(EquationService.java:35)
+	at com.algebraic.integration.EquationIntegrationTest.shouldHandleWhitespaceVariations(EquationIntegrationTest.java:190)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+com.algebraic.integration.EquationIntegrationTest.shouldHandleComplexExpressionWithParentheses -- Time elapsed: 0.025 s <<< ERROR!
+java.lang.IllegalArgumentException: Invalid postfix expression: insufficient operands for operator +
+	at com.algebraic.service.PostfixTreeService.buildPostfixTree(PostfixTreeService.java:82)
+	at com.algebraic.service.EquationService.storeEquation(EquationService.java:35)
+	at com.algebraic.integration.EquationIntegrationTest.shouldHandleComplexExpressionWithParentheses(EquationIntegrationTest.java:72)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+com.algebraic.integration.EquationIntegrationTest.shouldReconstructInfixCorrectlyFromPostfixTree -- Time elapsed: 0.011 s <<< ERROR!
+java.lang.IllegalArgumentException: Invalid postfix expression: insufficient operands for operator *
+	at com.algebraic.service.PostfixTreeService.buildPostfixTree(PostfixTreeService.java:82)
+	at com.algebraic.service.EquationService.storeEquation(EquationService.java:35)
+	at com.algebraic.integration.EquationIntegrationTest.shouldReconstructInfixCorrectlyFromPostfixTree(EquationIntegrationTest.java:165)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+

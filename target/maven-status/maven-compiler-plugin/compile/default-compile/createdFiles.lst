@@ -1,0 +1,13 @@
+com\algebraic\model\NodeType.class
+com\algebraic\controller\EquationController.class
+com\algebraic\dto\StoreEquationRequest.class
+com\algebraic\service\PostfixTreeService.class
+com\algebraic\dto\EvaluateEquationRequest.class
+com\algebraic\dto\StoreEquationResponse.class
+com\algebraic\Application.class
+com\algebraic\model\Node.class
+com\algebraic\dto\EvaluateEquationResponse.class
+com\algebraic\dto\EquationInfo.class
+com\algebraic\model\Equation.class
+com\algebraic\dto\GetEquationsResponse.class
+com\algebraic\service\EquationService.class
